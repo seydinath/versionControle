@@ -1,0 +1,7 @@
+# Short Reflection Report (200-300 words)
+
+Pendant cet exercice, le premier defi etait de bien comprendre la logique de Git: la difference entre `add`, `commit`, `push`, ainsi que le role des branches. Au debut, nous avions tendance a travailler directement sur `main`, puis nous avons compris que creer une branche par fonctionnalite rend le travail plus propre et plus securise. La gestion des conflits de merge a aussi ete une difficulte, surtout quand deux personnes modifiaient la meme zone du fichier. Avec la pratique, nous avons appris a lire les marqueurs de conflit et a resoudre ces situations plus calmement.
+
+La mise en place de la CI avec GitHub Actions nous a beaucoup aide. Avant, il fallait penser a lancer les tests manuellement. Avec le pipeline, chaque push declenche automatiquement les verifications, ce qui reduit les oublis. Quand un test echoue ou qu'une erreur de style est detectee, le retour est rapide et visible pour toute l'equipe. Cela rend le cycle de correction plus court et plus efficace.
+
+Enfin, les pratiques de QA ont ameliore la qualite globale du projet. Les tests unitaires nous ont oblige a penser aux cas limites, comme la division par zero. Le linter a apporte une coherence de style entre les contributions. Les revues de code en pull request ont renforce la collaboration: chacun pouvait proposer des ameliorations, expliquer ses choix et apprendre des autres. Au final, Git, CI et QA ont rendu notre travail plus organise, plus collaboratif et plus fiable.
